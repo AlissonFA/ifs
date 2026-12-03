@@ -12,7 +12,7 @@ public class Atividade05 {
 
         Scanner sc = new Scanner(System.in);
 
-        for (int i = 1; true; ) {
+        for (int i = 1; i < 2; ) {
             System.out.print("Digite um número (0 para parar): ");
             int numero = sc.nextInt();
 
