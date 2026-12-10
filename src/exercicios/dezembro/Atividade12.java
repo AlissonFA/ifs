@@ -16,7 +16,7 @@ public class Atividade12 {
         int numeroAleatorio = aleatorio.nextInt(1, 101);
 
         do {
-            System.out.print("Qual seu palpite? ");
+            System.out.print("Palpite: ");
             palpite = sc.nextInt();
             tentativas += 1;
 
